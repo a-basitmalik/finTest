@@ -1,0 +1,58 @@
+name: cmsapp
+description: A complaint management system app for Pakistan Railways.
+
+publish_to: 'none'
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase core & services (compatible versions)
+  firebase_core: ^2.32.0
+  firebase_auth: ^4.20.0
+  firebase_storage: ^11.7.7
+  cloud_firestore: ^4.17.0
+  # Date & formatting
+  intl: ^0.18.0
+
+  # Fonts
+  google_fonts: ^4.0.4
+
+  # File picker
+  file_picker: ^8.1.4
+
+  # UI & Navigation
+  curved_navigation_bar: ^1.0.3
+  cupertino_icons: ^1.0.5
+  video_player: ^2.8.6
+
+  # Social logins
+  google_sign_in: ^6.2.1
+  flutter_facebook_auth: ^6.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/gog_logo.png
+    - assets/images/fb_logo.png
+    - assets/images/background.png
+    - assets/images/pr1_logo.jpg
+    - assets/images/pr1_logo1.jpg
+    - assets/images/railway_logo.png
+    - assets/images/railway_logo-removebg.png
+    - assets/images/bg1.jpg
+    - assets/images/bg2.jpg
+    - assets/images/bg3.jpg
+    - assets/images/bg5.jpg
+    - assets/images/bg8.jpg
+    - assets/videos/splashvideo.mp4
+dependency_overrides:
+  web: ^0.5.1
